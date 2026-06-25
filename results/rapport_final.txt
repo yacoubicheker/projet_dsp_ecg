@@ -1,0 +1,32 @@
+╔══════════════════════════════════════════════╗
+║       RAPPORT ANALYSE DSP — ECG             ║
+║       2026-06-25 20:39:27              ║
+╚══════════════════════════════════════════════╝
+
+━━━ SIGNAL ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Fichier           : data/ecg_signal.csv
+  Points total      : 66
+  Durée totale      : 0.1806 s
+  Fréquence éch.    : 357.1 Hz
+  Valeur min        : 0.1
+  Valeur max        : 3.95
+  Moyenne           : 0.6238
+  Écart-type        : 0.8863
+
+━━━ ANALYSE CARDIAQUE ━━━━━━━━━━━━━━━━━━━━━━━━
+  Battements (pics R)   : 1
+  BPM moyen             : 0.0
+
+━━━ DSP Sxx(f) — MÉTHODE WELCH ━━━━━━━━━━━━━━━
+  Formule : Sxx(f) = lim(T→∞) 1/T · E[|X(f)|²]
+  → 44.64 Hz  |  Puissance = -22.91 dB/Hz
+
+━━━ ANOMALIES ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Points hors seuil 3-sigma : 3
+
+  STATUT : ANOMALIE DETECTEE !
+  >> SIGNAL ANORMAL — 3 point(s) hors seuil 3-sigma
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Visualisation : results/dsp_ecg_analyse.png
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
